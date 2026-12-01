@@ -212,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/annalakshmia910-art/leetcode/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/annalakshmia910-art/leetcode/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/annalakshmia910-art/leetcode/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/annalakshmia910-art/leetcode/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/annalakshmia910-art/leetcode/tree/master/0053-maximum-subarray) |
 | [0059-spiral-matrix-ii](https://github.com/annalakshmia910-art/leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/annalakshmia910-art/leetcode/tree/master/0063-unique-paths-ii) |
@@ -370,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/annalakshmia910-art/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/annalakshmia910-art/leetcode/tree/master/0022-generate-parentheses) |
+| [0051-n-queens](https://github.com/annalakshmia910-art/leetcode/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/annalakshmia910-art/leetcode/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/annalakshmia910-art/leetcode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/annalakshmia910-art/leetcode/tree/master/0079-word-search) |
@@ -691,4 +693,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/annalakshmia910-art/leetcode/tree/master/0543-diameter-of-binary-tree) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/annalakshmia910-art/leetcode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
