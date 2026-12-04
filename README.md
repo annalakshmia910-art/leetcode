@@ -158,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0061-rotate-list](https://github.com/annalakshmia910-art/leetcode/tree/master/0061-rotate-list) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/annalakshmia910-art/leetcode/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0141-linked-list-cycle](https://github.com/annalakshmia910-art/leetcode/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/annalakshmia910-art/leetcode/tree/master/0146-lru-cache) |
 | [0147-insertion-sort-list](https://github.com/annalakshmia910-art/leetcode/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/annalakshmia910-art/leetcode/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/annalakshmia910-art/leetcode/tree/master/0206-reverse-linked-list) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/annalakshmia910-art/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/annalakshmia910-art/leetcode/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/annalakshmia910-art/leetcode/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/annalakshmia910-art/leetcode/tree/master/0146-lru-cache) |
 | [0187-repeated-dna-sequences](https://github.com/annalakshmia910-art/leetcode/tree/master/0187-repeated-dna-sequences) |
 | [0242-valid-anagram](https://github.com/annalakshmia910-art/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/annalakshmia910-art/leetcode/tree/master/0268-missing-number) |
@@ -472,6 +474,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/annalakshmia910-art/leetcode/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/annalakshmia910-art/leetcode/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/annalakshmia910-art/leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0303-range-sum-query-immutable](https://github.com/annalakshmia910-art/leetcode/tree/master/0303-range-sum-query-immutable) |
@@ -687,6 +690,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Doubly-Linked List
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/annalakshmia910-art/leetcode/tree/master/0146-lru-cache) |
 | [0460-lfu-cache](https://github.com/annalakshmia910-art/leetcode/tree/master/0460-lfu-cache) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/annalakshmia910-art/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Queue
