@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0227-basic-calculator-ii](https://github.com/annalakshmia910-art/leetcode/tree/master/0227-basic-calculator-ii) |
 | [0232-implement-queue-using-stacks](https://github.com/annalakshmia910-art/leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/annalakshmia910-art/leetcode/tree/master/0234-palindrome-linked-list) |
+| [0682-baseball-game](https://github.com/annalakshmia910-art/leetcode/tree/master/0682-baseball-game) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -258,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0518-coin-change-ii](https://github.com/annalakshmia910-art/leetcode/tree/master/0518-coin-change-ii) |
 | [0643-maximum-average-subarray-i](https://github.com/annalakshmia910-art/leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/annalakshmia910-art/leetcode/tree/master/0645-set-mismatch) |
+| [0682-baseball-game](https://github.com/annalakshmia910-art/leetcode/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/annalakshmia910-art/leetcode/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/annalakshmia910-art/leetcode/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/annalakshmia910-art/leetcode/tree/master/0733-flood-fill) |
@@ -450,6 +452,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/annalakshmia910-art/leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/annalakshmia910-art/leetcode/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/annalakshmia910-art/leetcode/tree/master/0068-text-justification) |
+| [0682-baseball-game](https://github.com/annalakshmia910-art/leetcode/tree/master/0682-baseball-game) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/annalakshmia910-art/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/annalakshmia910-art/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Combinatorics
