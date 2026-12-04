@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1447-simplified-fractions](https://github.com/annalakshmia910-art/leetcode/tree/master/1447-simplified-fractions) |
 | [1668-maximum-repeating-substring](https://github.com/annalakshmia910-art/leetcode/tree/master/1668-maximum-repeating-substring) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/annalakshmia910-art/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2288-apply-discount-to-prices](https://github.com/annalakshmia910-art/leetcode/tree/master/2288-apply-discount-to-prices) |
 ## Stack
 |  |
 | ------- |
