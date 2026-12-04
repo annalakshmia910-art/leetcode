@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1408-string-matching-in-an-array](https://github.com/annalakshmia910-art/leetcode/tree/master/1408-string-matching-in-an-array) |
 | [1447-simplified-fractions](https://github.com/annalakshmia910-art/leetcode/tree/master/1447-simplified-fractions) |
 | [1668-maximum-repeating-substring](https://github.com/annalakshmia910-art/leetcode/tree/master/1668-maximum-repeating-substring) |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/annalakshmia910-art/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Stack
 |  |
 | ------- |
@@ -446,6 +447,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/annalakshmia910-art/leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/annalakshmia910-art/leetcode/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/annalakshmia910-art/leetcode/tree/master/0068-text-justification) |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/annalakshmia910-art/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/annalakshmia910-art/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Combinatorics
 |  |
