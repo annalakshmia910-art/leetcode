@@ -255,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0274-h-index](https://github.com/annalakshmia910-art/leetcode/tree/master/0274-h-index) |
 | [0287-find-the-duplicate-number](https://github.com/annalakshmia910-art/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/annalakshmia910-art/leetcode/tree/master/0303-range-sum-query-immutable) |
+| [0322-coin-change](https://github.com/annalakshmia910-art/leetcode/tree/master/0322-coin-change) |
 | [0324-wiggle-sort-ii](https://github.com/annalakshmia910-art/leetcode/tree/master/0324-wiggle-sort-ii) |
 | [0407-trapping-rain-water-ii](https://github.com/annalakshmia910-art/leetcode/tree/master/0407-trapping-rain-water-ii) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/annalakshmia910-art/leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -342,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/annalakshmia910-art/leetcode/tree/master/0120-triangle) |
 | [0152-maximum-product-subarray](https://github.com/annalakshmia910-art/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/annalakshmia910-art/leetcode/tree/master/0198-house-robber) |
+| [0322-coin-change](https://github.com/annalakshmia910-art/leetcode/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/annalakshmia910-art/leetcode/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/annalakshmia910-art/leetcode/tree/master/0518-coin-change-ii) |
 | [1668-maximum-repeating-substring](https://github.com/annalakshmia910-art/leetcode/tree/master/1668-maximum-repeating-substring) |
@@ -646,6 +648,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/annalakshmia910-art/leetcode/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/annalakshmia910-art/leetcode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0200-number-of-islands](https://github.com/annalakshmia910-art/leetcode/tree/master/0200-number-of-islands) |
+| [0322-coin-change](https://github.com/annalakshmia910-art/leetcode/tree/master/0322-coin-change) |
 | [0407-trapping-rain-water-ii](https://github.com/annalakshmia910-art/leetcode/tree/master/0407-trapping-rain-water-ii) |
 | [0733-flood-fill](https://github.com/annalakshmia910-art/leetcode/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/annalakshmia910-art/leetcode/tree/master/0743-network-delay-time) |
@@ -661,10 +664,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/annalakshmia910-art/leetcode/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/annalakshmia910-art/leetcode/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/annalakshmia910-art/leetcode/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/annalakshmia910-art/leetcode/tree/master/0518-coin-change-ii) |
 ## Geometry
 |  |
