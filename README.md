@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/annalakshmia910-art/leetcode/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/annalakshmia910-art/leetcode/tree/master/0509-fibonacci-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/annalakshmia910-art/leetcode/tree/master/0779-k-th-symbol-in-grammar) |
+| [0781-rabbits-in-forest](https://github.com/annalakshmia910-art/leetcode/tree/master/0781-rabbits-in-forest) |
 | [0973-k-closest-points-to-origin](https://github.com/annalakshmia910-art/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1447-simplified-fractions](https://github.com/annalakshmia910-art/leetcode/tree/master/1447-simplified-fractions) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/annalakshmia910-art/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/annalakshmia910-art/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0460-lfu-cache](https://github.com/annalakshmia910-art/leetcode/tree/master/0460-lfu-cache) |
 | [0645-set-mismatch](https://github.com/annalakshmia910-art/leetcode/tree/master/0645-set-mismatch) |
+| [0781-rabbits-in-forest](https://github.com/annalakshmia910-art/leetcode/tree/master/0781-rabbits-in-forest) |
 | [0904-fruit-into-baskets](https://github.com/annalakshmia910-art/leetcode/tree/master/0904-fruit-into-baskets) |
 | [1122-relative-sort-array](https://github.com/annalakshmia910-art/leetcode/tree/master/1122-relative-sort-array) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/annalakshmia910-art/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -273,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/annalakshmia910-art/leetcode/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/annalakshmia910-art/leetcode/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/annalakshmia910-art/leetcode/tree/master/0733-flood-fill) |
+| [0781-rabbits-in-forest](https://github.com/annalakshmia910-art/leetcode/tree/master/0781-rabbits-in-forest) |
 | [0806-number-of-lines-to-write-string](https://github.com/annalakshmia910-art/leetcode/tree/master/0806-number-of-lines-to-write-string) |
 | [0875-koko-eating-bananas](https://github.com/annalakshmia910-art/leetcode/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/annalakshmia910-art/leetcode/tree/master/0904-fruit-into-baskets) |
@@ -387,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/annalakshmia910-art/leetcode/tree/master/0011-container-with-most-water) |
 | [0179-largest-number](https://github.com/annalakshmia910-art/leetcode/tree/master/0179-largest-number) |
 | [0324-wiggle-sort-ii](https://github.com/annalakshmia910-art/leetcode/tree/master/0324-wiggle-sort-ii) |
+| [0781-rabbits-in-forest](https://github.com/annalakshmia910-art/leetcode/tree/master/0781-rabbits-in-forest) |
 | [0969-pancake-sorting](https://github.com/annalakshmia910-art/leetcode/tree/master/0969-pancake-sorting) |
 ## Trie
 |  |
